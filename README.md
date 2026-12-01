@@ -1,1 +1,1 @@
-# linkpaper-resesarch
+# linkpaper-research
